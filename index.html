@@ -1,4 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <title>OBMC Enroll Now</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Gill Sans', 'Gill Sans MT', sans-serif;
+            background-image: linear-gradient(rgba(243, 245, 248, 0.12), rgba(243, 245, 248, 0.12)),
+                              url('https://plain-apac-prod-public.komododecks.com/202611/26/Dyh9rFVZaZEUtuOoKFsJ/image.png');
+            background-position: center center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-color: linear-gradient(to bottom, rgba(243, 245, 248, 0.12), rgba(243, 245, 248, 0.12));
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            margin: 0;
+            padding-top: 82px;
+            
+        }
+
+
+        .navbar-brand {
+            color: #17365d;
+            font-weight: bold;
+        }
+
+        .navbar {
+            min-height: 82px;
+            z-index: 1030;
+        }
+
+        .navbar-brand img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+        }
+
+        .navbar-nav .nav-link {
+            color: #17365d;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        section[id] {
+            scroll-margin-top: 82px;
+        }
+
+            .navbar-brand span {
+                font-size: 0.95rem;
+            }
+
+            .navbar-brand img {
+                width: 56px;
+                height: 56px;
+            }
+
+            .navbar-collapse {
+                margin-top: 0.75rem;
+                padding-bottom: 0.25rem;
+            }
+
+            .navbar-nav {
+                align-items: stretch;
+            }
+
+            .navbar-nav .nav-link,
+            .navbar-nav .btn {
+                display: block;
+                width: 100%;
+                text-align: left;
+            }
+
+        .title {
+            color: #17365d;
+            font-weight: bold;
+        }
+
+        .gold {
+            color: #b68a2a;
+            font-weight: 600;
+        }
+
+        main {
+            flex: 1;
+        }
+
+        .content-section {
+            background-color: transparent;
+            padding: 2.5rem 1rem !important;
+        }
+
+        .content-section > .container {
+            padding: clamp(1.25rem, 3vw, 2.5rem);
+            background-color: rgba(255, 255, 255, 0.9);
+            border: 1px solid rgba(23, 54, 93, 0.08);
+            border-radius: 1rem;
+            box-shadow: 0 0.25rem 1rem rgba(23, 54, 93, 0.12);
+        }
+
+        .card {
+            background-color: rgba(255, 255, 255, 0.96);
+        }
+
+        .school-card img {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .hero {
+            padding: clamp(3rem, 8vw, 6rem) 1rem;
+            background-color: rgba(170, 245, 255, 0.611);
+            text-align: center;
+        }
+
+        .hero-caption {
+            width: min(90%, 800px);
+            margin: 0 auto;
+            color: #b94747;
+        }
+
+        .hero-caption h1 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            font-weight: bold;
+        }
+
+
+        .enroll-panel {
+            background-color: rgba(255, 255, 255, 0.96);
+            border: 1px solid rgba(23, 54, 93, 0.08);
+        }
+
+        .upload-box {
+            border: 2px dashed #b8c3d1;
+            background-color: #eaf4fd;
+        }
+
+        footer {
+            text-decoration: none;
+            max-width: 100%;
+            margin-top: auto;
+            width: 100%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .footer-inner {
+            max-width: 2000px;
+        }
+
+        footer a {
+            text-decoration: none;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header id="home">
+
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+
+            <div class="container">
+
+                <a class="navbar-brand d-flex align-items-center gap-2 fs-5" href="#home">
+
+                    <img src="https://findschools.ph/wp-content/uploads/2026/03/OBMCLOGO2024-04-1.webp"
+                        alt="O.B. Montessori Center Logo">
+
+                    <span>O.B. MONTESSORI CENTER</span>
+
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mainNavigation" aria-controls="mainNavigation"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNavigation">
+                    <ul class="navbar-nav ms-lg-auto align-items-lg-center gap-lg-2">
+
+                        <li class="nav-item">
+                            <a class="nav-link px-2" href="#home">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link px-2" href="#about">About Us</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link px-2" href="#requirements">Requirements</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link px-2" href="#enroll">Enrollment</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="btn btn-primary rounded-1 px-3" href="https://obmontessori.orangeapps.ph/" target="_blank">
+                                School Portal
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+
+        </nav>
+
+    <header id="home">
+
+        <div class="hero">
+            <div class="hero-caption">
+                <h1>A DIAMOND LEGACY OF LEARNING</h1>
+                <p>
+                    Welcome to O.B. Montessori Center—a place where students learn, grow,
+                    and discover their full potential.
+                </p>
+                <a href="https://anyabasuil.github.io/FV_ICT9S_Q2Drill2_Basuil_Anya/" class="btn btn-warning px-4">
+                    Learn More
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="about" class="py-5 content-section">
+
+            <div class="container">
+
+                <div class="row align-items-center g-4">
+
+                    <div class="col-md-6">
+
+                        <h2 class="title mb-3">
+                            About Our School
+                        </h2>
+
+                        <p class="text-secondary">
+                            O.B. Montessori Center is a progressive
+                            co-educational school in the Philippines
+                            that follows the educational philosophy
+                            of Dr. Maria Montessori.
+                        </p>
+
+                        <p class="text-secondary">
+                            The school aims to develop independent,
+                            responsible, and productive individuals.
+                            Students are encouraged to explore their
+                            interests, develop their abilities, and
+                            become lifelong learners.
+                        </p>
+
+                        <p class="gold">
+                            A Diamond Legacy of Learning.
+                        </p>
+
+                        <a href="https://obmontessori.edu.ph/"
+                            target="_blank"
+                            class="btn btn-primary px-4">
+                            Official Website
+                        </a>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/bd21fe51-4035-4581-af3d-8e5ad73c641e/RAF09633.JPG"
+                            class="img-fluid rounded-3 shadow-sm"
+                            alt="OBMC learning environment">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    <section id="campuses" class="py-5 bg-light">
+
+        <div class="container">
+
+            <div class="row align-items-center g-4">
+
+                <div class="col-md-6">
+
+                <h2 class="title">
+                    Our Campuses
+                </h2>
+
+                <p class="text-secondary">
+                    Explore the five campuses of
+                    O.B. Montessori Center.
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+    <br>
+    <br>
+
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card school-card h-100 shadow-sm">
+
+                        <img
+                            src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/51bf9a1b-c4fc-42b1-abe6-945af52780da/OBMC+MONTESSORI+AN+1+-+AY+2026+FA.jpg"
+                            class="card-img-top"
+                            alt="School campus building">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title title">
+                                OBMC Angeles
+                            </h5>
+
+                            <p class="gold fw-semibold small">
+                                Angeles City, Pampanga
+                            </p>
+
+                            <p class="card-text text-secondary">
+                                Our Angeles Campus, located in the culturally rich and vibrant province of Pampanga, 
+                                provides a nurturing and dynamic Montessori environment for students to thrive academically and personally.
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card school-card h-100 shadow-sm">
+
+                        <img
+                            src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/9804865a-f6de-47d0-b463-c569491b9621/OBMC+MONTESSORI+FV+1+-+AY+2026+FA.jpg"
+                            class="card-img-top"
+                            alt="School campus building">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title title">
+                                OBMC Fairview
+                            </h5>
+
+                            <p class="gold fw-semibold small">
+                                Fairview, Quezon City
+                            </p>
+
+                            <p class="card-text text-secondary">
+                               Our Fairview Campus in Quezon City 
+                               delivers quality Montessori education to its thriving community of young families.  
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card school-card h-100 shadow-sm">
+
+                        <img
+                            src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/affba656-d015-4b96-a8ba-3ef5bbbc2c39/OBMC+MONTESSORI+GH+-+AY+2026+FA.jpg"
+                            class="card-img-top"
+                            alt="School campus building">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title title">
+                                OBMC Greenhills
+                            </h5>
+
+                            <p class="gold fw-semibold small">
+                                Greenhills, San Juan City
+                            </p>
+
+                            <p class="card-text text-secondary">
+                                Our Greenhills Campus in San Juan City nurtures creativity, a passion for learning, 
+                                and a commitment to community service in a fun, engaging environment.
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-6">
+
+                    <div class="card school-card h-100 shadow-sm">
+
+                        <img
+                            src="https://obmontessori.orangeapps.ph/landing/obmontessori/images/Las%20Pinas%20Facade.jpg"
+                            class="card-img-top"
+                            alt="School campus building">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title title">
+                                OBMC Las Piñas
+                            </h5>
+
+                            <p class="gold fw-semibold small">
+                                B.F. Homes, Las Piñas City
+                            </p>
+
+                            <p class="card-text text-secondary">
+                                The Las Piñas Campus honors local heritage, including the Sarao jeepney and the 19th-century 
+                                Bamboo Organ, within a welcoming environment that supports student growth and learning.
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-6">
+
+                    <div class="card school-card h-100 shadow-sm">
+
+                        <img
+                            src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/97d122d3-7288-49cb-bcdd-3c210e3366f8/OBMC+MONTESSORI+SA+1+-+AY+2026+FA.jpg"
+                            class="card-img-top"
+                            alt="School campus building">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title title">
+                                OBMC Sta. Ana
+                            </h5>
+
+                            <p class="gold fw-semibold small">
+                                Sta. Ana, Manila City
+                            </p>
+
+                            <p class="card-text text-secondary">
+                                Located in Manila's heritage district, our Sta. Ana Campus is known for strong academics, 
+                                community involvement, and a deep appreciation for culture and heritage.
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <br>
+
+
+    <br>
+
+    <section class="bg-light py-5">
+
+        <div class="container text-center">
+
+            <h2 class="title mb-3">
+                Learn More About OBMC
+            </h2>
+
+            <p class="text-secondary">
+                Visit the official website for more information
+                about the school and its programs.
+            </p>
+
+            <a href="https://obmontessori.edu.ph/"
+               target="_blank"
+               class="btn btn-primary px-4">
+                Visit Official Website
+            </a>
+
+        </div>
+    </section>
+
+    <br>
+
+
+    <br>
+
+    <footer id="contact" class="bg-dark text-white pt-5 pb-3">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-md-5">
+
+                    <h5 class="text-warning">
+                        O.B. MONTESSORI CENTER
+                    </h5>
+
+                    <p class="text-white-50">
+                        A Diamond Legacy of Learning.
+                        Developing independent, responsible,
+                        and productive individuals.
+                    </p>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <h5 class="text-warning">Quick Links</h5>
+
+                    <ul class="list-unstyled">
+
+                        <li class="mb-2">
+                            <a href="#home" class="text-white-50">
+                                Home
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="#about" class="text-white-50">
+                                About Us
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="#campuses" class="text-white-50">
+                                Campuses
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <h5 class="text-warning">Contact Information</h5>
+
+                    <p class="text-white-50">
+                        Phone: +63 2 8722 9720 to 26
+                    </p>
+
+                    <p class="text-white-50">
+                        Email: info@obmontessori.edu.ph
+                    </p>
+
+                    <a href="https://obmontessori.edu.ph/"
+                       target="_blank"
+                       class="text-white">
+                        Official Website
+                    </a>
+
+                </div>
+
+            </div>
+
+            <hr class="border-secondary">
+
+            <div class="text-center text-white-50 small">
+
+                <p class="mb-1">
+                    © 2026 O.B. Montessori Center.
+                    All Rights Reserved.
+                </p>
+
+                <p class="mb-0">
+                    Anya H. Basuil 9-Sapphire 
+                    
+                </p>
+
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>
+
+<!---References:
+Contributors, M. O. J. T. a. B. (n.d.-b). Input group. https://getbootstrap.com/docs/5.3/forms/input-group/
+O.B. Montessori Center. (n.d.). O.B. Montessori Center. 
+    https://obmontessori.edu.ph/
+    NO AI USED.
 
 
 

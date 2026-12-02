@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q2 Project | Enroll Now</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Gill Sans', 'Gill Sans MT', sans-serif;
+            background-image:
+                linear-gradient(rgba(243, 245, 248, 0.35), rgba(243, 245, 248, 0.35)),
+                url('https://plain-apac-prod-public.komododecks.com/202611/26/Dyh9rFVZaZEUtuOoKFsJ/image.png');
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-color: #f3f5f8;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            padding-top: 82px;
+            margin: 0;
+        }
+
+        .navbar {
+            min-height: 82px;
+            z-index: 1030;
+        }
+
+        .navbar-brand {
+            color: #17365d;
+            font-weight: bold;
+        }
+
+        .navbar-brand img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+        }
+
+        .navbar-nav .nav-link {
+            color: #17365d;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+
+        main {
+            flex: 1;
+        }
+
+        .hero {
+            padding: 4rem 1rem;
+            background-color: rgba(170, 245, 255, 0.611);
+            text-align: center;
+        }
+
+        .hero h1 {
+            color: #17365d;
+            font-weight: bold;
+
+        }
+
+        .gold {
+            color: #b68a2a;
+            font-weight: 600;
+        }
+
+        .content-section {
+            padding: 2.5rem 1rem;
+        }
+
+        .form-container {
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: clamp(1.25rem, 4vw, 3rem);
+            border-radius: 1rem;
+            border: 1px solid rgba(23, 54, 93, 0.08);
+            box-shadow: 0 0.25rem 1rem rgba(23, 54, 93, 0.12);
+        }
+
+        .section-title {
+            color: #17365d;
+            font-weight: bold;
+            border-bottom: 2px solid #b68a2a;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            color: #17365d;
+            font-weight: 600;
+        }
+
+        .form-control,
+        .form-select {
+            border: 1px solid #cbd5e1;
+            padding: 0.7rem;
+        }
+
+        .form-control:focus,
+        .form-select:focus {
+            border-color: #17365d;
+            box-shadow: 0 0 0 0.2rem rgba(23, 54, 93, 0.12);
+        }
+
+        .upload-box {
+            border: 2px dashed #b8c3d1;
+            background-color: #eaf4fd;
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background-color: #17365d;
+            border-color: #17365d;
+        }
+
+        .btn-primary:hover {
+            background-color: #102846;
+            border-color: #102846;
+        }
+
+        .form-note {
+            background-color: #eaf4fd;
+            color: #17365d;
+            padding: 1rem;
+            border-radius: 0.5rem;
+        }
+
+        footer {
+            margin-top: auto;
+            width: 100%;
+        }
+
+        footer a {
+            text-decoration: none;
+        }
+
+
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center gap-2 fs-5" href="index.html">
+
+                <img src="https://findschools.ph/wp-content/uploads/2026/03/OBMCLOGO2024-04-1.webp"
+                     alt="O.B. Montessori Center Logo">
+
+                <span>O.B. MONTESSORI CENTER</span>
+
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavigation"
+                    aria-controls="mainNavigation"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavigation">
+
+                <ul class="navbar-nav ms-lg-auto align-items-lg-center gap-lg-2">
+
+                    <li class="nav-item">
+                        <a class="nav-link px-2" href="index.html">Home Page</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link px-2" href="page2.html">Courses Offer</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link px-2 active" href="page3.html">Enroll Now</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link px-2" href="page4.html">Contact Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link px-2" href="page5.html">About the Group</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="btn btn-primary rounded-1 px-3"
+                           href="https://obmontessori.orangeapps.ph/"
+                           target="_blank">
+                            School Portal
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <header class="hero">
+
+        <div class="container">
+
+            <h1>Enroll Now!</h1>
+
+            <p class="lead text-secondary">
+                Begin your child's learning journey with us.
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <section class="content-section">
+
+            <div class="container">
+
+                <div class="form-container">
+
+                    <div class="text-center mb-5">
+
+                        <h2 class="section-title">
+                            Student Enrollment Form
+                        </h2>
+
+                        <p class="text-secondary">
+                            Please fill out the information below.
+                            All required fields must be completed.
+                        </p>
+
+                    </div>
+
+                    <form action="#" method="post" enctype="multipart/form-data">
+
+                        <h3 class="section-title h4">
+                            Student Information
+                        </h3>
+
+                        <div class="row g-3 mb-4">
+
+                            <div class="col-md-4">
+
+                                <label class="form-label">First Name</label>
+
+                                <input type="text" class="form-control"
+                                       placeholder="Enter first name" required>
+
+                            </div>
+
+                            <div class="col-md-4">
+
+                                <label class="form-label">Middle Name</label>
+
+                                <input type="text" class="form-control"
+                                       placeholder="Enter middle name">
+
+                            </div>
+
+                            <div class="col-md-4">
+
+                                <label class="form-label">Last Name</label>
+
+                                <input type="text" class="form-control"
+                                       placeholder="Enter last name" required>
+
+                            </div>
+
+
+                            <div class="col-md-6">
+
+                                <label class="form-label">Date of Birth</label>
+
+                                <input type="date" class="form-control" required>
+
+                            </div>
+
+                            <div class="col-md-6">
+
+                                <label class="form-label">Gender</label>
+
+                                <select class="form-select" required>
+
+                                    <option value="" selected disabled>
+                                        Select gender
+                                    </option>
+
+                                    <option>Male</option>
+                                    <option>Female</option>
+                                    <option>Prefer not to say</option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="col-md-6">
+
+                                <label class="form-label">Grade Level Applying For</label>
+
+                                <select class="form-select" required>
+
+                                    <option value="" selected disabled>
+                                        Select grade level
+                                    </option>
+
+                                    <option>Casa</option>
+                                    <option>Primary Grade School</option>
+                                    <option>Intermediate Grade School</option>
+                                    <option>Junior High School</option>
+                                    <option>Senior High School</option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="col-md-6">
+
+                                <label class="form-label">Preferred Campus</label>
+
+                                <select class="form-select" required>
+
+                                    <option value="" selected disabled>
+                                        Select campus
+                                    </option>
+
+                                    <option>Angeles</option>
+                                    <option>Fairview</option>
+                                    <option>Greenhills</option>
+                                    <option>Las Piñas</option>
+                                    <option>Sta. Ana</option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="col-12">
+
+                                <label class="form-label">Home Address</label>
+
+                                <textarea class="form-control" rows="3"
+                                          placeholder="Enter complete home address"
+                                          required></textarea>
+
+                            </div>
+
+                        </div>
+
+
+                        <h3 class="section-title h4">
+                            Parent / Guardian Information
+                        </h3>
+
+                        <div class="row g-3 mb-4">
+
+                            <div class="col-md-6">
+
+                                <label class="form-label">Parent / Guardian Name</label>
+
+                                <input type="text" class="form-control"
+                                       placeholder="Enter full name" required>
+
+                            </div>
+
+
+                            <div class="col-md-6">
+
+                                <label class="form-label">Relationship to Student</label>
+
+                                <select class="form-select" required>
+
+                                    <option value="" selected disabled>
+                                        Select relationship
+                                    </option>
+
+                                    <option>Mother</option>
+                                    <option>Father</option>
+                                    <option>Guardian</option>
+                                    <option>Other</option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="col-md-6">
+
+                                <label class="form-label">Contact Number</label>
+
+                                <input type="tel" class="form-control"
+                                       placeholder="09XXXXXXXXX" required>
+
+                            </div>
+
+
+                            <div class="col-md-6">
+
+                                <label class="form-label">Email Address</label>
+
+                                <input type="email" class="form-control"
+                                       placeholder="example@email.com" required>
+
+                            </div>
+
+                        </div>
+
+                        <h3 class="section-title h4">
+                            Additional Information
+                        </h3>
+
+                        <div class="row g-3 mb-4">
+
+                            <div class="col-12">
+
+                                <label class="form-label">
+                                    Previous School (if applicable)
+                                </label>
+
+                                <input type="text" class="form-control"
+                                       placeholder="Enter previous school">
+
+                            </div>
+
+
+                            <div class="col-12">
+
+                                <label class="form-label">
+                                    Additional Information or Requests
+                                </label>
+
+                                <textarea class="form-control" rows="4"
+                                          placeholder="Write any additional information here..."></textarea>
+
+                            </div>
+
+                        </div>
+
+                        <h3 class="section-title h4">
+                            Student Photo
+                        </h3>
+
+                        <div class="upload-box mb-4">
+
+                            <p class="text-secondary mb-2">
+                                Upload a recent student photograph.
+                            </p>
+
+                            <input type="file" class="form-control"
+                                   accept="image/*">
+
+                            <small class="text-secondary d-block mt-2">
+                                Image placeholder: Replace with the required photo if needed.
+                            </small>
+
+                        </div>
+
+                        <div class="form-note mb-4">
+
+                            <h5 class="fw-bold">
+                                Before Submitting
+                            </h5>
+
+                            <p class="mb-0">
+                                Please review all the information you have entered
+                                before submitting your enrollment form.
+                            </p>
+
+                        </div>
+
+                        <div class="form-check mb-4">
+
+                            <input class="form-check-input" type="checkbox"
+                                   id="agreement" required>
+
+                            <label class="form-check-label" for="agreement">
+                                I confirm that the information provided above is accurate.
+                            </label>
+
+                        </div>
+
+                        <div class="text-center">
+
+                            <button type="submit" class="btn btn-primary px-5 me-2">
+                                Submit Application
+                            </button>
+
+                            <button type="reset" class="btn btn-outline-secondary px-5">
+                                Reset Form
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="bg-dark text-white pt-5 pb-3">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-md-5">
+
+                    <h5 class="text-warning">
+                        O.B. MONTESSORI CENTER
+                    </h5>
+
+                    <p class="text-white-50">
+                        A Diamond Legacy of Learning.
+                        Developing independent, responsible,
+                        and productive individuals.
+                    </p>
+
+                </div>
+
+
+                <div class="col-md-3">
+
+                    <h5 class="text-warning">Quick Links</h5>
+
+                    <ul class="list-unstyled">
+
+                        <li class="mb-2">
+                            <a href="index.html" class="text-white-50">
+                                Home Page
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="page2.html" class="text-white-50">
+                                Courses Offer
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="page3.html" class="text-white-50">
+                                Enroll Now
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="page4.html" class="text-white-50">
+                                Contact Us
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="page5.html" class="text-white-50">
+                                About the Group
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <h5 class="text-warning">
+                        Contact Information
+                    </h5>
+
+                    <p class="text-white-50">
+                        Phone: +63 2 8722 9720 to 26
+                    </p>
+
+                    <p class="text-white-50">
+                        Email: info@obmontessori.edu.ph
+                    </p>
+
+                    <a href="https://obmontessori.edu.ph/"
+                       target="_blank" class="text-white">
+                        Official Website
+                    </a>
+
+                </div>
+
+            </div>
+
+            <hr class="border-secondary">
+
+            <div class="text-center text-white-50 small">
+
+                <p class="mb-1">
+                    © 2026 O.B. Montessori Center.
+                    All Rights Reserved.
+                </p>
+
+                <p class="mb-0">
+                    Anya H. Basuil
+                    Seana Adreen S. Bautista
+                    Kevin John R. Goda
+                    9-Sapphire 
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

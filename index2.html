@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q2 Project | Courses Offered</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+
+        body {
+            font-family: 'Gill Sans', 'Gill Sans MT', sans-serif;
+            background-image:
+                linear-gradient(rgba(243, 245, 248, 0.35), rgba(243, 245, 248, 0.35)),
+                url('https://plain-apac-prod-public.komododecks.com/202611/26/Dyh9rFVZaZEUtuOoKFsJ/image.png');
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-color: #f3f5f8;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            padding-top: 82px;
+            margin: 0;
+        }
+
+        .navbar {
+            min-height: 82px;
+            z-index: 1030;
+        }
+
+        .navbar-brand {
+            color: #17365d;
+            font-weight: bold;
+        }
+
+        .navbar-brand img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+        }
+
+        .navbar-nav .nav-link {
+            color: #17365d;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        main {
+            flex: 1;
+        }
+
+        .hero {
+            background: rgba(207, 249, 255, 0.716);
+            padding: clamp(3rem, 7vw, 5rem) 1rem;
+            text-align: center;
+        }
+
+        .hero h1,
+        .section-title,
+        .card-title {
+            color: #17365d;
+            font-weight: bold;
+        }
+
+        .hero h1 {
+            font-size: clamp(2rem, 5vw, 3rem);
+        }
+
+        .gold {
+            color: #b68a2a;
+            font-weight: 600;
+        }
+
+        .content-section {
+            padding: 2.5rem 1rem;
+        }
+
+        .content-panel {
+            background: rgba(255, 255, 255, 0.93);
+            border: 1px solid rgba(23, 54, 93, 0.08);
+            border-radius: 1rem;
+            padding: clamp(1.25rem, 3vw, 2.5rem);
+            box-shadow: 0 0.25rem 1rem rgba(23, 54, 93, 0.12);
+        }
+
+        .course-card {
+            border: 0;
+            border-radius: 0.9rem;
+            background: rgba(255, 255, 255, 0.97);
+        }
+
+
+        .course-card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+        }
+
+        .level-label {
+            color: #b68a2a;
+            font-size: 0.9rem;
+            font-weight: 700;
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+        }
+
+        .age-note {
+            background: #d1e7ff;
+            color: #17365d;
+            border-radius: 0.5rem;
+            padding: 0.65rem 0.8rem;
+            font-size: 0.9rem;
+        }
+
+        .info-strip {
+            background: #fff;
+            border-left: 5px solid #b68a2a;
+            border-radius: 0.5rem;
+            padding: 1rem 1.25rem;
+        }
+
+        .btn-primary {
+            background-color: #17365d;
+            border-color: #17365d;
+        }
+
+  
+        footer {
+            margin-top: auto;
+            width: 100%;
+        }
+
+        footer a {
+            text-decoration: none;
+        }
+
+
+            .navbar-nav {
+                align-items: stretch;
+            }
+
+            .navbar-nav .nav-link,
+            .navbar-nav .btn {
+                display: block;
+                width: 100%;
+                text-align: left;
+            }
+
+
+    </style>
+</head>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+
+            <div class="container">
+
+                <a class="navbar-brand d-flex align-items-center gap-2 fs-5" href="#home">
+
+                    <img src="https://findschools.ph/wp-content/uploads/2026/03/OBMCLOGO2024-04-1.webp"
+                        alt="O.B. Montessori Center Logo">
+
+                    <span>O.B. MONTESSORI CENTER</span>
+
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mainNavigation" aria-controls="mainNavigation"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNavigation">
+                    <ul class="navbar-nav ms-lg-auto align-items-lg-center gap-lg-2">
+
+                        <li class="nav-item">
+                            <a class="nav-link px-2" href="#home">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link px-2" href="#about">About Us</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link px-2" href="#requirements">Requirements</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link px-2" href="#enroll">Enrollment</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="btn btn-primary rounded-1 px-3" href="https://obmontessori.orangeapps.ph/" target="_blank">
+                                School Portal
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+
+        </nav>
+
+    <header class="hero">
+
+        <div class="container">
+
+            <h1>Our Courses Offered</h1>
+
+            <p class="lead text-secondary mx-auto mb-0" style="max-width: 780px;">
+                Explore the different educational levels offered at O.B. Montessori Center,
+                from Casa to Senior High School.
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <section class="content-section">
+
+            <div class="container content-panel">
+
+                <div class="text-center mb-4">
+
+                    <h2 class="section-title">Learning at Every Stage</h2>
+
+                    <p class="text-secondary mb-0">
+                        Each level provides learning experiences that support students as they grow and develop.
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="card course-card h-100 shadow-sm">
+
+                            <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/8048edd1-98cc-42df-b46b-905a84cd33dc/CASA+PROGRAM+5+-+18+copy.jpg?format=2500w"
+                                 class="card-img-top" alt="Casa program">
+
+                            <div class="card-body d-flex flex-column">
+
+                                <p class="level-label mb-2">Pre-Kindergarten to Kindergarten</p>
+
+                                <h3 class="card-title h4">Casa Program</h3>
+
+                                <p class="text-secondary">
+                                    The Casa level introduces young learners to a prepared learning environment
+                                    where they can build independence, practical skills, and a love for learning.
+                                </p>
+
+                                <div class="age-note mt-auto">
+                                    For young learners
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="card course-card h-100 shadow-sm">
+
+                            <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/657faeff-12bc-4b51-8191-a96f7179912d/PRIMARY+PROGRAM+4+-+RAF07977.JPG"
+                                 class="card-img-top" alt="Primary school">
+
+                            <div class="card-body d-flex flex-column">
+
+                                <p class="level-label mb-2">Grades 1 to 3</p>
+
+                                <h3 class="card-title h4">Primary Programs</h3>
+
+                                <p class="text-secondary">
+                                    Students strengthen their foundations in literacy, numeracy, communication,
+                                    and other important areas through active learning.
+                                </p>
+
+                                <div class="age-note mt-auto">
+                                    Elementary learning
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="card course-card h-100 shadow-sm">
+
+                            <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/308f6785-a4ae-4970-a7ef-8a3236344bff/JAR_2646a.jpg"
+                                 class="card-img-top" alt="Intermediate school">
+
+                            <div class="card-body d-flex flex-column">
+
+                                <p class="level-label mb-2">Grades 4 to 6</p>
+
+                                <h3 class="card-title h4">Intermediate Programs</h3>
+
+                                <p class="text-secondary">
+                                    Learners develop deeper knowledge, critical-thinking skills, and greater
+                                    responsibility as they prepare for the next stage of education.
+                                </p>
+
+                                <div class="age-note mt-auto">
+                                    Upper elementary learning
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="col-md-6 col-lg-6">
+
+                        <div class="card course-card h-100 shadow-sm">
+
+                            <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/4069ea7e-83d6-4367-8825-71aa1ad6b88d/JUNIOR+HIGH+SCHOOL+PROGRAM+-+HERO+IMAGE+-+JAR_3329a.jpg"
+                                 class="card-img-top" alt="Junior High School">
+
+                            <div class="card-body d-flex flex-column">
+
+                                <p class="level-label mb-2">Grades 7 to 10</p>
+
+                                <h3 class="card-title h4">Junior High Programs</h3>
+
+                                <p class="text-secondary">
+                                    Junior High School encourages students to become more independent learners,
+                                    explore different subjects, and build skills for their future studies.
+                                </p>
+
+                                <div class="age-note mt-auto">
+                                    Junior secondary learning
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-6">
+
+                        <div class="card course-card h-100 shadow-sm">
+
+                            <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/0bd933b3-baff-49ad-a136-becbc219422a/JAR_3796a.jpg"
+                                 class="card-img-top" alt="Senior High School">
+
+                            <div class="card-body d-flex flex-column">
+
+                                <p class="level-label mb-2">Grades 11 to 12</p>
+
+                                <h3 class="card-title h4">Senior High Programs</h3>
+
+                                <p class="text-secondary">
+                                    Senior High School helps students prepare for their chosen next steps,
+                                    including higher education, future careers, and other opportunities.
+                                </p>
+
+                                <div class="age-note mt-auto">
+                                    Senior secondary learning
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="info-strip mt-5">
+
+                    <h3 class="h5 section-title mb-2">
+                        A Learning Journey from Casa to SHS
+                    </h3>
+
+                    <p class="text-secondary mb-0">
+                        O.B. Montessori Center provides learning opportunities across different stages of
+                        education. Contact the school directly for the latest program details, grade levels,
+                        and admission information.
+                    </p>
+
+                </div>
+
+                <div class="text-center mt-4">
+
+                    <a href="page3.html" class="btn btn-primary px-4">
+                        Proceed to Enrollment
+                    </a>
+
+                    <a href="https://obmontessori.edu.ph/" target="_blank"
+                       class="btn btn-outline-primary px-4 ms-2">
+                        Official Website
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-white pt-5 pb-3">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-md-5">
+
+                    <h5 class="text-warning">
+                        O.B. MONTESSORI CENTER
+                    </h5>
+
+                    <p class="text-white-50">
+                        A Diamond Legacy of Learning.
+                        Developing independent, responsible, and productive individuals.
+                    </p>
+
+                </div>
+
+
+                <div class="col-md-3">
+
+                    <h5 class="text-warning">Quick Links</h5>
+
+                    <ul class="list-unstyled">
+
+                        <li class="mb-2">
+                            <a href="index.html" class="text-white-50">Home Page</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="page2.html" class="text-white-50">Courses Offer</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="page3.html" class="text-white-50">Enroll Now</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="page4.html" class="text-white-50">Contact Us</a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="page5.html" class="text-white-50">About the Group</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <h5 class="text-warning">Contact Information</h5>
+
+                    <p class="text-white-50 mb-2">
+                        Phone: +63 2 8722 9720 to 26
+                    </p>
+
+                    <p class="text-white-50 mb-2">
+                        Email: info@obmontessori.edu.ph
+                    </p>
+
+                    <a href="https://obmontessori.edu.ph/" target="_blank" class="text-white">
+                        Official Website
+                    </a>
+
+                </div>
+
+            </div>
+
+            <hr class="border-secondary">
+
+            <div class="text-center text-white-50 small">
+
+                <p class="mb-1">
+                    © 2026 O.B. Montessori Center. All Rights Reserved.
+                </p>
+
+                <p class="mb-0">
+                    Anya H. Basuil
+                    Seana Adreen S. Bautista
+                    Kevin John R. Goda
+                    9-Sapphire 
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+</body>
+</html>

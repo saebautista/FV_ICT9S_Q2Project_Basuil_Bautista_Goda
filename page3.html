@@ -54,15 +54,16 @@
 
         .hero {
             padding: 4rem 1rem;
-            background-color: rgba(170, 245, 255, 0.611);
+            background: rgba(207, 249, 255, 0.716);
             text-align: center;
         }
 
         .hero h1 {
             color: #17365d;
             font-weight: bold;
-
+            font-size: clamp(2rem, 5vw, 3rem);
         }
+        
 
         .gold {
             color: #b68a2a;
@@ -117,11 +118,6 @@
         .btn-primary {
             background-color: #17365d;
             border-color: #17365d;
-        }
-
-        .btn-primary:hover {
-            background-color: #102846;
-            border-color: #102846;
         }
 
         .form-note {
@@ -183,7 +179,7 @@
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link px-2 active" href="page3.html">Enroll Now</a>
+                        <a class="nav-link px-2 active" href="page3.html" aria-current="page">Enroll Now</a>
                     </li>
 
                     <li class="nav-item">

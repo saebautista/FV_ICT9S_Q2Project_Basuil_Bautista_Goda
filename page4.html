@@ -1,0 +1,734 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | O.B. Montessori Center</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+
+        html, body {
+            min-height: 100%;
+        }
+
+        body {
+            font-family: 'Gill Sans', 'Gill Sans MT', sans-serif;
+            background-image: url('https://plain-apac-prod-public.komododecks.com/202611/26/Dyh9rFVZaZEUtuOoKFsJ/image.png');
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-color: #f3f5f8;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            margin: 0;
+            padding-top: 82px;
+        }
+
+        main {
+            flex: 1;
+        }
+
+        .navbar {
+            min-height: 82px;
+            z-index: 1030;
+            background-color: white;
+        }
+
+        .navbar-brand {
+            color:  #17365d;
+            font-weight: bold;
+        }
+
+        .navbar-brand img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+        }
+
+        .navbar-nav .nav-link {
+            color:  #17365d;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .navbar .btn-primary {
+            background-color: #17365d;
+            border-color: #17365d;
+        }
+
+        .navbar .btn-primary:hover,
+        .navbar .btn-primary:focus {
+            background-color: #102846;
+            border-color: #102846;
+        }
+
+        .btn-primary {
+            background-color:  #17365d;
+            border-color:  #17365d;
+        }
+
+        .btn-warning {
+            background-color: #b68a2a;
+            border-color: #b68a2a;
+            color: white;
+        }
+
+
+         .hero {
+            background: rgba(207, 249, 255, 0.716);
+            padding: clamp(3rem, 7vw, 5rem) 1rem;
+            text-align: center;
+        }
+
+        .hero h1,
+        .section-title,
+        .card-title {
+            color: #17365d;
+            font-weight: bold;
+        }
+
+        .hero h1 {
+            font-size: clamp(2rem, 5vw, 3rem);
+        }
+
+        .gold {
+            color: #b68a2a;
+        }
+
+        .section-title {
+            color:  #17365d;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 0.5rem;
+        }
+
+        .title {
+            color: #17365d;
+            font-weight: bold;
+        }
+
+        .section-description {
+            color: #5b6470;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .school-card {
+            border: none;
+            border-radius: 12px;
+            overflow: hidden;
+            background-color: white;
+        }
+
+
+        .school-card img {
+            height: 210px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .school-card .card-title {
+            color:  #17365d;
+            font-weight: bold;
+        }
+
+        .school-card .location {
+            color: #b68a2a;
+            font-weight: 600;
+        }
+
+        .school-card ul {
+            padding-left: 1.2rem;
+            color: #4b5563;
+            line-height: 1.6;
+        }
+
+        .school-card li + li {
+            margin-top: 0.3rem;
+        }
+
+        .contact-panel {
+            background-color: rgba(255, 255, 255, 0.95);
+            border: 1px solid rgba(23, 54, 93, 0.1);
+            border-radius: 12px;
+        }
+
+        .text-panel {
+            width: min(100%, 760px);
+            max-width: 100%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .contact-panel h2 {
+            color:  #17365d;
+            font-weight: bold;
+        }
+
+        .table thead {
+            background-color:  #17365d;
+            color: white;
+        }
+
+        .table thead th {
+            background-color:  #17365d;
+            color: white;
+        }
+
+        .form-control,
+        .form-select {
+            border-color: #d5dce5;
+        }
+
+        .form-control:focus,
+        .form-select:focus {
+            border-color: #b68a2a;
+            box-shadow: 0 0 0 0.2rem rgba(182, 138, 42, 0.15);
+        }
+
+        .contact-section {
+            padding-top: 2rem;
+            padding-bottom: 4rem;
+        }
+
+        footer {
+            background-color: #172b45;
+            margin-top: auto;
+        }
+
+        footer a {
+            text-decoration: none;
+        }
+
+        h2.section-title {
+            font-size: 20px;
+            color: #17365d;
+            font-weight: bold;
+        }
+
+        p.section-description {
+            font-size: 14px;
+            color: #5b6470;
+            font-weight: 500;
+        }
+
+
+
+    </style>
+</head>
+
+<body>
+
+    <header id="home">
+        
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center gap-2 fs-5" href="index.html">
+
+                <img src="https://findschools.ph/wp-content/uploads/2026/03/OBMCLOGO2024-04-1.webp"
+                     alt="O.B. Montessori Center Logo">
+
+                <span>O.B. MONTESSORI CENTER</span>
+
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavigation"
+                    aria-controls="mainNavigation"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavigation">
+
+                <ul class="navbar-nav ms-lg-auto align-items-lg-center gap-lg-2">
+
+                    <li class="nav-item">
+                        <a class="nav-link px-2" href="index.html">Home Page</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link px-2" href="page2.html">Courses Offer</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link px-2" href="page3.html">Enroll Now</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link px-2 active" href="page4.html" aria-current="page">Contact Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link px-2" href="page5.html">About the Group</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="btn btn-primary rounded-1 px-3"
+                           href="https://obmontessori.orangeapps.ph/"
+                           target="_blank">
+                            School Portal
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+    
+        <div class="hero">
+            <div class="hero-caption">
+
+                <h1>CONTACT US</h1>
+
+                <p class="mt-3 mb-4">
+                    Whether you are exploring enrollment at one of our campuses
+                    or need to reach a specific school office, we are here to assist.
+                    Find the contact details of our campuses below.
+                </p>
+
+                <a href="#campuses" class="btn btn-warning px-4 py-2">
+                    Explore Our Campuses
+                </a>
+
+            </div>
+        </div>
+    </header>
+
+
+    <main>
+
+    <section id="campuses" class="py-5">
+
+        <div class="container">
+
+            <div class="contact-panel text-panel p-4 shadow-sm text-center mb-4">
+
+                <h2 class="title mb-2">
+                    Our Campuses
+                </h2>
+
+                <p class="text-secondary mb-0">
+                    Explore the five campuses of O.B. Montessori Center.
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+
+        <div class="container">
+            <div class="row g-4">
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card school-card h-100 shadow-sm">
+
+                            <img
+                                src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/51bf9a1b-c4fc-42b1-abe6-945af52780da/OBMC+MONTESSORI+AN+1+-+AY+2026+FA.jpg"
+                                class="card-img-top"
+                                alt="O.B. Montessori Angeles Campus">
+
+                            <div class="card-body p-4">
+
+                                <h5 class="card-title">OBMC Angeles</h5>
+
+                                <p class="location small">Angeles City, Pampanga</p>
+
+                                <ul class="mb-0">
+                                    <li>Address: MacArthur Highway, Angeles City, Pampanga</li>
+                                    <li>Landline: +63 45 626 1189</li>
+                                    <li>Mobile: +63 969 645 4495, +63 933 676 2615</li>
+                                    <li>Email: admissions_an@obmontessori.edu.ph</li>
+                                </ul>
+
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card school-card h-100 shadow-sm">
+
+                            <img
+                                src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/9804865a-f6de-47d0-b463-c569491b9621/OBMC+MONTESSORI+FV+1+-+AY+2026+FA.jpg"
+                                class="card-img-top"
+                                alt="O.B. Montessori Fairview Campus">
+
+                            <div class="card-body p-4">
+
+                                <h5 class="card-title">OBMC Fairview</h5>
+
+                                <p class="location small">Fairview, Quezon City</p>
+
+                                <ul class="mb-0">
+                                    <li>Address: Belfast cor. Napoli Sts., Neapolitan IV, Brittany Subd., Fairview, Quezon City</li>
+                                    <li>Landline: +63 2 8461 4060 to 74 (or +63 2 8461 7773 to 74)</li>
+                                    <li>Mobile: +63 909 560 4067, +63 999 952 2104, +63 999 952 2102</li>
+                                    <li>Email: admissions_fv@obmontessori.edu.ph</li>
+                                </ul>
+
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card school-card h-100 shadow-sm">
+
+                            <img
+                                src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/affba656-d015-4b96-a8ba-3ef5bbbc2c39/OBMC+MONTESSORI+GH+-+AY+2026+FA.jpg"
+                                class="card-img-top"
+                                alt="O.B. Montessori Greenhills Campus">
+
+                            <div class="card-body p-4">
+
+                                <h5 class="card-title">OBMC Greenhills</h5>
+
+                                <p class="location small">Greenhills, San Juan City</p>
+
+                                <ul class="mb-0">
+                                    <li>Address: 3 Eisenhower Street, Greenhills, San Juan City</li>
+                                    <li>Landline: +63 2 8722 9720 to 26</li>
+                                    <li>Mobile: +63 949 833 9286, +63 949 833 9305, +63 918 419 4504</li>
+                                    <li>Email: admissions_gh@obmontessori.edu.ph</li>
+                                </ul>
+
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-md-6 col-lg-6">
+                        <div class="card school-card h-100 shadow-sm">
+
+                            <img
+                                src="https://obmontessori.orangeapps.ph/landing/obmontessori/images/Las%20Pinas%20Facade.jpg"
+                                class="card-img-top"
+                                alt="O.B. Montessori Las Piñas Campus">
+
+                            <div class="card-body p-4">
+
+                                <h5 class="card-title">OBMC Las Piñas</h5>
+
+                                <p class="location small">B.F. Homes, Las Piñas City</p>
+
+                                <ul class="mb-0">
+                                    <li>Address: B.F. Homes, Las Piñas City</li>
+                                    <li>Landline: +63 2 8820 3011 to 12</li>
+                                    <li>Mobile: +63 936 098 2170, +63 921 325 1838</li>
+                                    <li>Email: admissions_lp@obmontessori.edu.ph</li>
+                                </ul>
+
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-md-6 col-lg-6">
+                        <div class="card school-card h-100 shadow-sm">
+
+                            <img
+                                src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/97d122d3-7288-49cb-bcdd-3c210e3366f8/OBMC+MONTESSORI+SA+1+-+AY+2026+FA.jpg"
+                                class="card-img-top"
+                                alt="O.B. Montessori Sta. Ana Campus">
+
+                            <div class="card-body p-4">
+
+                                <h5 class="card-title">OBMC Sta. Ana</h5>
+
+                                <p class="location small">Sta. Ana, Manila City</p>
+
+                                <ul class="mb-0">
+                                    <li>Address: 2241 Pedro Gil Street, Sta. Ana, Manila City</li>
+                                    <li>Landline: +63 2 8563 5356, +63 2 8563 5358</li>
+                                    <li>Mobile: +63 927 838 7004, +63 928 459 6762</li>
+                                    <li>Email: admissions_sa@obmontessori.edu.ph</li>
+                                </ul>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <section id="contact" class="contact-section">
+
+            <div class="container">
+
+                <div class="contact-panel text-panel p-4 shadow-sm text-center mb-4">
+
+                    <h2 class="title mb-2">Get in Touch</h2>
+
+                    <p class="text-secondary mb-0">
+                        For questions and concerns, you may contact our school offices.
+                    </p>
+
+                </div>
+                <div class="row align-items-stretch g-4">
+
+                    <div class="col-lg-7">
+
+                        <div class="contact-panel h-100 p-4 shadow-sm">
+
+                            <h2 class="mb-3">Office Hours</h2>
+
+                            <p class="text-secondary">
+                                Below are the office hours for different departments.
+                            </p>
+
+                            <div class="table-responsive">
+
+                                <table class="table table-bordered table-hover align-middle mb-0">
+
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">Day</th>
+                                            <th scope="col">Office Hours</th>
+                                            <th scope="col">Department</th>
+                                        </tr>
+                                    </thead>
+
+                                    <tbody>
+                                        <tr>
+                                            <td>Monday</td>
+                                            <td>8:00 AM - 4:00 PM</td>
+                                            <td>Registrar's Office</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Tuesday</td>
+                                            <td>8:00 AM - 4:00 PM</td>
+                                            <td>Accounting Office</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Wednesday</td>
+                                            <td>8:00 AM - 4:00 PM</td>
+                                            <td>Guidance Office</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Thursday</td>
+                                            <td>8:00 AM - 4:00 PM</td>
+                                            <td>Campus Manager's Office</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Friday</td>
+                                            <td>8:00 AM - 3:00 PM</td>
+                                            <td>Admin Office</td>
+                                        </tr>
+                                    </tbody>
+
+                                </table>
+
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-lg-5">
+
+                        <div class="contact-panel h-100 p-4 shadow-sm">
+
+                            <h2 class="mb-3">Contact Form</h2>
+
+                            <p class="text-secondary">
+                                Send us your questions or concerns.
+                            </p>
+
+                            <form class="contact-form" action="form_submission.php" method="post">
+
+                                <div class="mb-3">
+                                    <label for="visitor-name" class="form-label">Your Name</label>
+                                    <input type="text" class="form-control" id="visitor-name"
+                                        name="visitor-name" placeholder="Enter your full name" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="visitor-email" class="form-label">Email Address</label>
+                                    <input type="email" class="form-control" id="visitor-email"
+                                        name="visitor-email" placeholder="you@example.com" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="visitor-campus" class="form-label">Select Your Campus</label>
+
+                                    <select id="visitor-campus" name="campuses"
+                                        class="form-select" required>
+
+                                        <option value="" selected disabled>Choose your campus</option>
+                                        <option value="gh">Greenhills</option>
+                                        <option value="fv">Fairview</option>
+                                        <option value="an">Angeles</option>
+                                        <option value="lp">Las Piñas</option>
+                                        <option value="sa">Sta. Ana</option>
+
+                                    </select>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="visitor-subject" class="form-label">Subject</label>
+                                    <input type="text" class="form-control" id="visitor-subject"
+                                        name="visitor-subject" placeholder="Enter the subject" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="visitor-message" class="form-label">Message</label>
+                                    <textarea class="form-control" id="visitor-message"
+                                        name="visitor-message" rows="4"
+                                        placeholder="Enter your message" required></textarea>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary px-4">
+                                    SUBMIT
+                                </button>
+
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-white pt-5 pb-3">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-md-5">
+
+                    <h5 class="text-warning">
+                        O.B. MONTESSORI CENTER
+                    </h5>
+
+                    <p class="text-white-50">
+                        A Diamond Legacy of Learning.
+                        Developing independent, responsible,
+                        and productive individuals.
+                    </p>
+
+                </div>
+
+
+                <div class="col-md-3">
+
+                    <h5 class="text-warning">Quick Links</h5>
+
+                    <ul class="list-unstyled">
+
+                        <li class="mb-2">
+                            <a href="index.html" class="text-white-50">
+                                Home Page
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="page2.html" class="text-white-50">
+                                Courses Offer
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="page3.html" class="text-white-50">
+                                Enroll Now
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="page4.html" class="text-white-50">
+                                Contact Us
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="page5.html" class="text-white-50">
+                                About the Group
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <h5 class="text-warning">
+                        Contact Information
+                    </h5>
+
+                    <p class="text-white-50">
+                        Phone: +63 2 8722 9720 to 26
+                    </p>
+
+                    <p class="text-white-50">
+                        Email: info@obmontessori.edu.ph
+                    </p>
+
+                    <a href="https://obmontessori.edu.ph/"
+                       target="_blank" class="text-white">
+                        Official Website
+                    </a>
+
+                </div>
+
+            </div>
+
+            <hr class="border-secondary">
+
+            <div class="text-center text-white-50 small">
+
+                <p class="mb-1">
+                    © 2026 O.B. Montessori Center.
+                    All Rights Reserved.
+                </p>
+
+                <p class="mb-0">
+                    Anya H. Basuil
+                    Seana Adreen S. Bautista
+                    Kevin John R. Goda
+                    9-Sapphire 
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
+<!-- References:
+O.B. Montessori Center. (n.d.). O.B. Montessori Center.
+https://obmontessori.edu.ph/
+
+NO AI USED.
+-->
